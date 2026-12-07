@@ -1,30 +1,83 @@
 ---
 ---
 
-@article{seddik2025pots,
-  title={POTS: PROOF-OF-TRAINING-STEPS FOR BACKDOOR DETECTION IN LARGE LANGUAGE MODELS},
-  author={Seddik, Issam and Souihi, Sami and Tamaazousti, Mohamed and Tucci Piergiovanni, Sara},
-  journal={arXiv preprint arXiv:2510.15106},
-  year={2025},
-  pdf={2510.15106v1 (4).pdf},
-  selected={true}
-}
-
-@article{seddik2026power,
-  title={THE POWER OF BACKDOOR ABSORPTION IN COMMUNITY TRAINING},
-  author={Seddik, Issam and Souihi, Sami and Tamaazousti, Mohamed and Tucci Piergiovanni, Sara},
-  journal={arXiv preprint arXiv:2607.06643},
+@inproceedings{seddik2026sparse,
+  title={No Need to Verify Every Step: Sparse Audits Can Protect Against Backdoors in Community-Driven LLM Training},
+  author={Seddik, Issam and others},
+  booktitle={Under review at the IEEE/IFIP International Conference on Dependable Systems and Networks (DSN)},
+  abbr={DSN'27},
   year={2026},
-  pdf={2607.06643v1 (1).pdf},
+  abstract={Excluding a trainer after K rejections provably bounds accepted malicious updates, whatever the training length or attack timing. With 10% malicious trainers, auditing only 30% of steps brings attack success back to the clean baseline on Llama-3.1-8B and Ministral-8B, with no accuracy loss.},
   selected={true}
 }
 
 @article{seddik2026why,
-  title={WHY BACKDOORING NEURAL NETWORKS IS SO EASY ?},
+  title={Why Backdooring Neural Networks Is So Easy?},
   author={Seddik, Issam and Seddik, Mohamed El Amine},
-  journal={arXiv preprint arXiv:2609.36117},
+  journal={Under review at the International Conference on Learning Representations (ICLR)},
+  abbr={ICLR'27},
+  arxiv={2609.36117},
   year={2026},
   month={12},
   pdf={2609.36117v1.pdf},
+  abstract={We prove in closed form that feature learning makes networks more poisonable: the trigger strength an attacker needs scales as the poisoning rate to the power -1/4 instead of -1/2, so audits built on linear-model heuristics underestimate the risk.},
   selected={true}
+}
+
+@article{seddik2026power,
+  title={The Power of Backdoor Absorption in Community Training},
+  author={Seddik, Issam and Souihi, Sami and Tamaazousti, Mohamed and Tucci Piergiovanni, Sara},
+  journal={arXiv preprint arXiv:2607.06643},
+  abbr={arXiv},
+  arxiv={2607.06643},
+  year={2026},
+  pdf={2607.06643v1 (1).pdf}
+}
+
+@inproceedings{seddik2025pots,
+  title={PoTS: Proof-of-Training-Steps for Backdoor Detection in Large Language Models},
+  author={Seddik, Issam and Souihi, Sami and Tamaazousti, Mohamed and Tucci Piergiovanni, Sara},
+  booktitle={International Conference on Foundation and Large Language Models (FLLM)},
+  abbr={FLLM},
+  arxiv={2510.15106},
+  year={2025},
+  pdf={2510.15106v1 (4).pdf},
+  abstract={A verifier that catches an unsafe update at the very step it is injected by replaying only the LM head: each check is 3x faster than a training step and audits are up to 70% cheaper. Evaluated against jailbreak and targeted over-refusal backdoors planted during instruction tuning of several open LLMs.},
+  selected={true}
+}
+
+@article{rami2027vehicular,
+  title={Integrity-Preserving Framework for Secure Vehicular Data Recording using DLT},
+  author={Rami, C. and Seddik, Issam and Aurag, F. and Essahraui, S. and Ouahbi, I. and El Makkaoui, K.},
+  journal={Cluster Computing},
+  abbr={Journal},
+  year={2027},
+  note={Accepted, to appear}
+}
+
+@misc{seddik2024patent,
+  title={Method and System for Secure Training of Multilayer Perceptron},
+  author={Seddik, Issam and others},
+  howpublished={European patent application, under examination},
+  abbr={Patent},
+  year={2024}
+}
+
+@article{seddik2023darija,
+  title={Moroccan Dialect NLP Resources for Data Engineering and Intelligent Systems},
+  author={Seddik, Issam and others},
+  journal={E3S Web of Conferences (ICIES'23)},
+  volume={412},
+  abbr={ICIES},
+  doi={10.1051/e3sconf/202341201063},
+  year={2023}
+}
+
+@inproceedings{seddik2023dbd,
+  title={Predicting Discharge Mode in Dielectric Barrier Discharge Systems using Machine Learning},
+  author={Seddik, Issam and others},
+  booktitle={International Conference on Networking, Intelligent Systems and Security (NISS'23), ACM ICPS},
+  abbr={NISS},
+  doi={10.1145/3607720.3607795},
+  year={2023}
 }
