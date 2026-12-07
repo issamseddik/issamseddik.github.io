@@ -6,13 +6,15 @@
   <title>Issam Seddik · AI Safety Researcher</title>
   <meta name="description" content="Issam Seddik is a Ph.D. researcher in AI safety at CEA LIST and Université Paris-Saclay, working on LLM training integrity, backdoors and safety evaluation.">
   <meta name="author" content="Issam Seddik">
-  <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#000000">
   <link rel="canonical" href="https://issamseddik.github.io/">
   <link rel="icon" type="image/png" href="/assets/favicon.png">
   <link rel="apple-touch-icon" href="/assets/favicon.png">
+  <link rel="preload" as="image" href="/assets/portrait.png">
   <link rel="stylesheet" href="/assets/style.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="/assets/app.js" defer></script>
 
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Issam Seddik · AI Safety Researcher">
@@ -43,27 +45,102 @@
 
 <div class="wrap">
 
-  <header class="hero">
-    <picture>
-      <source srcset="/assets/portrait.webp" type="image/webp">
-      <img class="portrait" src="/assets/portrait.png" width="480" height="471" alt="Ink sketch portrait of Issam Seddik">
-    </picture>
-    <div>
-      <h1>Issam Seddik</h1>
-      <p class="role">Ph.D. Researcher in AI Safety<br>CEA LIST · Université Paris-Saclay</p>
-      <ul class="links mono">
-        <li><a href="mailto:sedissam@gmail.com">email</a></li>
-        <li><a href="/assets/Issam_Seddik_CV.pdf">cv</a></li>
-        <li><a href="https://github.com/issamseddik">github</a></li>
-        <li><a href="https://www.linkedin.com/in/issamseddik">linkedin</a></li>
-      </ul>
-      <p class="status-line mono"><span class="dot" aria-hidden="true"></span>Available from 2027</p>
-    </div>
+  <!-- ===================================================== intro -->
+  <header class="intro">
+    <h1>Issam Seddik</h1>
+    <p class="role">Ph.D. Researcher in AI Safety · CEA LIST · Université Paris-Saclay</p>
+    <p class="thesis" aria-label="How do you trust a model you did not train yourself?"><span class="prompt">&gt; </span><span id="typed">how do you trust a model you did not train yourself?</span><span class="caret" aria-hidden="true"></span></p>
+    <ul class="links mono">
+      <li><a href="mailto:sedissam@gmail.com">email</a></li>
+      <li><a href="/assets/Issam_Seddik_CV.pdf">cv</a></li>
+      <li><a href="https://github.com/issamseddik">github</a></li>
+      <li><a href="https://www.linkedin.com/in/issamseddik">linkedin</a></li>
+    </ul>
+    <p class="status-line mono"><span class="dot" aria-hidden="true"></span>Available from 2027</p>
   </header>
 
+  <!-- ===================================================== desk -->
+  <section aria-label="Profile and papers">
+    <ul class="desk" id="desk">
+      <li style="--i:0; --r:-2.5deg">
+        <a class="sheet cover" href="/assets/Issam_Seddik_CV.pdf" data-caption="Issam Seddik · click to open the CV">
+          <span class="label"><span>Issam Seddik</span><span>cv</span></span>
+          <img src="/assets/portrait.png" width="480" height="471" alt="Ink sketch portrait of Issam Seddik">
+          <span class="label"><span>AI safety</span><span>2027</span></span>
+        </a>
+        <span class="tag">profile</span>
+      </li>
+      <li style="--i:1; --r:2deg">
+        <a class="sheet" href="#p-why" data-paper="why" aria-controls="viewer" aria-expanded="false"
+           data-caption="step 1 · understand · Why Backdooring Neural Networks Is So Easy? · ICLR’27, under review">
+          <img src="/assets/thumbs/why-backdooring-is-easy-2026.webp" width="640" height="828" alt="First page of Why Backdooring Neural Networks Is So Easy?" loading="eager">
+        </a>
+        <span class="tag">step 1 · understand</span>
+      </li>
+      <li style="--i:2; --r:-1.5deg">
+        <a class="sheet" href="#p-pots" data-paper="pots" aria-controls="viewer" aria-expanded="false"
+           data-caption="step 2 · detect · PoTS: Proof-of-Training-Steps · FLLM 2025, oral">
+          <img src="/assets/thumbs/pots-fllm2025.webp" width="640" height="828" alt="First page of PoTS: Proof-of-Training-Steps for Backdoor Detection in Large Language Models">
+        </a>
+        <span class="tag">step 2 · detect</span>
+      </li>
+      <li style="--i:3; --r:2.5deg">
+        <a class="sheet withheld" href="#p-sparse" data-paper="sparse" aria-controls="viewer" aria-expanded="false"
+           data-caption="step 3 · scale · No Need to Verify Every Step · DSN’27, under double-blind review">
+          <span class="ttl">No Need to Verify Every Step: Sparse Audits Can Protect Against Backdoors in Community-Driven LLM Training</span>
+          <span class="au">Anonymous authors</span>
+          <span class="lines" aria-hidden="true"></span>
+          <span class="stamp">under review</span>
+        </a>
+        <span class="tag">step 3 · scale</span>
+      </li>
+      <li style="--i:4; --r:-2deg">
+        <a class="sheet" href="#p-absorption" data-paper="absorption" aria-controls="viewer" aria-expanded="false"
+           data-caption="step 3 · scale · The Power of Backdoor Absorption in Community Training · arXiv 2026">
+          <img src="/assets/thumbs/backdoor-absorption-2026.webp" width="640" height="828" alt="First page of The Power of Backdoor Absorption in Community Training">
+        </a>
+        <span class="tag">step 3 · scale</span>
+      </li>
+    </ul>
+    <p class="caption mono" id="caption" aria-live="polite">hover a page · click a paper to open it</p>
+
+    <div class="viewer" id="viewer">
+      <div>
+        <article class="detail" id="d-why" hidden>
+          <p class="k mono">step 1 · understand</p>
+          <h3>Why Backdooring Neural Networks Is So Easy?</h3>
+          <p class="a"><span class="me">Issam Seddik</span>, Mohamed El Amine Seddik</p>
+          <p class="take">Feature learning makes networks <em>more</em> poisonable: the trigger strength an attacker needs scales as π<sup>−1/4</sup>, not π<sup>−1/2</sup>, in the poisoning rate π.</p>
+          <p class="meta mono"><span class="badge pending">ICLR 2027 · under review</span><a href="/assets/papers/why-backdooring-is-easy-2026.pdf">read pdf</a><a href="https://arxiv.org/abs/2609.36117">arXiv</a><a href="#p-why">bibtex</a><button class="close" type="button">close ×</button></p>
+        </article>
+        <article class="detail" id="d-pots" hidden>
+          <p class="k mono">step 2 · detect</p>
+          <h3>PoTS: Proof-of-Training-Steps for Backdoor Detection in Large Language Models</h3>
+          <p class="a"><span class="me">Issam Seddik</span>, Sami Souihi, Mohamed Tamaazousti, Sara Tucci Piergiovanni</p>
+          <p class="take">Catches an unsafe update at the very step it is injected by replaying only the LM head: each check is 3× faster than a training step, audits up to 70% cheaper.</p>
+          <p class="meta mono"><span class="badge ok">FLLM 2025 · oral</span><a href="/assets/papers/pots-fllm2025.pdf">read pdf</a><a href="https://arxiv.org/abs/2510.15106">arXiv</a><a href="#p-pots">bibtex</a><button class="close" type="button">close ×</button></p>
+        </article>
+        <article class="detail" id="d-sparse" hidden>
+          <p class="k mono">step 3 · scale</p>
+          <h3>No Need to Verify Every Step: Sparse Audits Can Protect Against Backdoors in Community-Driven LLM Training</h3>
+          <p class="a"><span class="me">Issam Seddik</span> et al.</p>
+          <p class="take">With 10% malicious trainers, auditing only 30% of steps and excluding a trainer after K rejections brings attack success back to the clean baseline, with no accuracy loss.</p>
+          <p class="meta mono"><span class="badge pending">DSN 2027 · under double-blind review</span><button class="close" type="button">close ×</button></p>
+        </article>
+        <article class="detail" id="d-absorption" hidden>
+          <p class="k mono">step 3 · scale</p>
+          <h3>The Power of Backdoor Absorption in Community Training</h3>
+          <p class="a"><span class="me">Issam Seddik</span>, Sami Souihi, Mohamed Tamaazousti, Sara Tucci Piergiovanni</p>
+          <p class="take">Backdoors planted by untrusted trainers are progressively erased by later honest training steps, which is what makes sparse auditing possible.</p>
+          <p class="meta mono"><span class="badge neutral">arXiv preprint · 2026</span><a href="/assets/papers/backdoor-absorption-2026.pdf">read pdf</a><a href="https://arxiv.org/abs/2607.06643">arXiv</a><a href="#p-absorption">bibtex</a><button class="close" type="button">close ×</button></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================== log -->
   <main id="main" class="log">
 
-    <!-- 01 ─ About -->
     <section class="step" id="about" aria-labelledby="h-about">
       <h2 id="h-about"><span class="n">01</span>About</h2>
       <p class="lead">I study how <strong>backdoors get into LLMs during fine-tuning</strong>, how to detect them, and whether further training removes them.</p>
@@ -74,39 +151,24 @@
       </dl>
     </section>
 
-    <!-- 02 ─ Research -->
     <section class="step" id="research" aria-labelledby="h-research">
       <h2 id="h-research"><span class="n">02</span>Research</h2>
-      <p class="question">My thesis asks one question: <em>how do you trust a model you did not train yourself?</em> I answer it in three steps.</p>
       <ol class="program">
         <li>
-          <div class="k"><b>step 1</b>understand</div>
-          <div>
-            <h3>Why backdoors are easy to plant</h3>
-            <p>Feature learning makes networks <em>more</em> poisonable. The trigger strength an attacker needs scales as π<sup>−1/4</sup> instead of π<sup>−1/2</sup> in the poisoning rate π, so audits built on linear-model heuristics underestimate the risk.</p>
-            <span class="ref">→ <a href="#p-why">ICLR’27, under review</a></span>
-          </div>
+          <div class="k"><b>1</b>understand</div>
+          <div><h3>Why backdoors are easy to plant</h3><p>Feature learning makes networks more poisonable than linear theory predicts. <a class="ref" href="#p-why">ICLR’27</a></p></div>
         </li>
         <li>
-          <div class="k"><b>step 2</b>detect</div>
-          <div>
-            <h3>Catch the unsafe update at the step it is injected</h3>
-            <p>PoTS verifies a training step by replaying only the LM head. Each check is 3× faster than a training step and audits are up to 70% cheaper, against jailbreak and targeted over-refusal backdoors planted during instruction tuning.</p>
-            <span class="ref">→ <a href="#p-pots">FLLM 2025</a></span>
-          </div>
+          <div class="k"><b>2</b>detect</div>
+          <div><h3>Catch the unsafe step as it happens</h3><p>PoTS verifies each training step at a third of its cost. <a class="ref" href="#p-pots">FLLM’25</a></p></div>
         </li>
         <li>
-          <div class="k"><b>step 3</b>scale</div>
-          <div>
-            <h3>Audit only the steps that matter</h3>
-            <p>Backdoors are progressively erased by later honest training. Exploiting this, excluding a trainer after K rejections provably bounds accepted malicious updates; with 10% malicious trainers, auditing 30% of steps restores clean-baseline attack success with no accuracy loss.</p>
-            <span class="ref">→ <a href="#p-sparse">DSN’27, under review</a> · <a href="#p-absorption">arXiv 2026</a></span>
-          </div>
+          <div class="k"><b>3</b>scale</div>
+          <div><h3>Audit only the steps that matter</h3><p>Checking 30% of steps is enough in community-driven training. <a class="ref" href="#p-sparse">DSN’27</a> <a class="ref" href="#p-absorption">arXiv’26</a></p></div>
         </li>
       </ol>
     </section>
 
-    <!-- 03 ─ Publications -->
     <section class="step" id="publications" aria-labelledby="h-pubs">
       <h2 id="h-pubs"><span class="n">03</span>Publications</h2>
       <p class="legend mono"><span class="badge ok">published / accepted</span><span class="badge pending">under review</span><span class="badge neutral">preprint</span></p>
@@ -176,18 +238,12 @@
         <li class="pub">
           <div class="t">Moroccan Dialect NLP Resources for Data Engineering and Intelligent Systems</div>
           <div class="a"><span class="me">Issam Seddik</span> et al.</div>
-          <div class="meta">
-            <span class="badge ok">ICIES 2023 · E3S Web of Conferences</span>
-            <a href="https://doi.org/10.1051/e3sconf/202341201063">doi</a>
-          </div>
+          <div class="meta"><span class="badge ok">ICIES 2023 · E3S Web of Conferences</span><a href="https://doi.org/10.1051/e3sconf/202341201063">doi</a></div>
         </li>
         <li class="pub">
           <div class="t">Predicting Discharge Mode in Dielectric Barrier Discharge Systems using Machine Learning</div>
           <div class="a"><span class="me">Issam Seddik</span> et al.</div>
-          <div class="meta">
-            <span class="badge ok">NISS 2023 · ACM ICPS</span>
-            <a href="https://doi.org/10.1145/3607720.3607795">doi</a>
-          </div>
+          <div class="meta"><span class="badge ok">NISS 2023 · ACM ICPS</span><a href="https://doi.org/10.1145/3607720.3607795">doi</a></div>
         </li>
       </ul>
 
@@ -201,19 +257,17 @@
       </ul>
     </section>
 
-    <!-- 04 ─ News -->
     <section class="step" id="news" aria-labelledby="h-news">
       <h2 id="h-news"><span class="n">04</span>News</h2>
       <ul class="rows">
-        <li><span class="d">Sep 2026</span><span class="r">Talk on <em>Towards Trustworthy Training via Backdoor Absorption</em> at the IAISS’26 summer school, Tuscany, Italy.</span></li>
+        <li><span class="d">Sep 2026</span><span class="r">Talk on <em>Towards Trustworthy Training via Backdoor Absorption</em> at the IAISS’26 summer school, Tuscany.</span></li>
         <li><span class="d">Jun 2026</span><span class="r">Poster <em>Foundation Models: Towards Trustworthy Training</em> at LIST Days, Palaiseau.</span></li>
-        <li><span class="d">Nov 2025</span><span class="r">Oral presentation of <a href="#p-pots">PoTS</a> at FLLM 2025, Vienna, Austria.</span></li>
+        <li><span class="d">Nov 2025</span><span class="r">Oral presentation of <a href="#p-pots">PoTS</a> at FLLM 2025, Vienna.</span></li>
         <li><span class="d">Nov 2024</span><span class="r">Started my Ph.D. at CEA LIST and Université Paris-Saclay.</span></li>
-        <li><span class="d">Sep 2024</span><span class="r">Filed a <a href="#p-patent">European patent application</a> on tamper-evident neural-network training.</span></li>
+        <li><span class="d">Sep 2024</span><span class="r">Filed a <a href="#p-patent">European patent application</a> on tamper-evident training.</span></li>
       </ul>
     </section>
 
-    <!-- 05 ─ Experience -->
     <section class="step" id="experience" aria-labelledby="h-exp">
       <h2 id="h-exp"><span class="n">05</span>Experience</h2>
       <ul class="rows">
@@ -221,29 +275,28 @@
           <span class="d">2024 – now</span>
           <span class="r"><b>CEA LIST</b>, Palaiseau
             <span class="sub">Ph.D. Researcher, AI Safety</span>
-            <span class="note">Auditable LLM training: protocol design, learning theory and experiments on H100/H200 Slurm clusters.</span></span>
+            <span class="note">Auditable LLM training: protocols, learning theory, H100/H200 experiments.</span></span>
         </li>
         <li>
           <span class="d">2024 – now</span>
           <span class="r"><b>Blockward</b>, remote
             <span class="sub">Technical Lead, LLM Products (part-time)</span>
-            <span class="note">Lead 5 engineers from prototype to production: BEE (LLM token-spend attribution for teams and agents), Orient (agent-based brainstorming board) and LegoLingo (language learning).</span></span>
+            <span class="note">Team of 5 · BEE (LLM token-spend attribution), Orient (agent brainstorming board), LegoLingo (language learning).</span></span>
         </li>
         <li>
           <span class="d">Mar – Sep 2024</span>
           <span class="r"><b>CEA LIST</b>, Palaiseau
             <span class="sub">M.Sc. Research Intern</span>
-            <span class="note">Invented blockchain-anchored, tamper-evident neural-network training (European patent application).</span></span>
+            <span class="note">Blockchain-anchored, tamper-evident training (European patent application).</span></span>
         </li>
         <li>
           <span class="d">2023 – 2025</span>
           <span class="r"><b>Community</b>
-            <span class="sub">Lead of I2A, university AI club · Core team of AtlasIA, open-source Moroccan-Darija AI community</span></span>
+            <span class="sub">Lead of I2A, university AI club · Core team of AtlasIA, open-source Moroccan-Darija AI</span></span>
         </li>
       </ul>
     </section>
 
-    <!-- 06 ─ Education -->
     <section class="step" id="education" aria-labelledby="h-edu">
       <h2 id="h-edu"><span class="n">06</span>Education</h2>
       <ul class="rows">
@@ -270,7 +323,7 @@
 
   <footer class="mono">
     <span>© 2026 Issam Seddik</span>
-    <span>last verified step · Dec 2026</span>
+    <span id="verified">all steps verified ✓</span>
   </footer>
 
 </div>
